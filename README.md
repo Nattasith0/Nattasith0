@@ -20,7 +20,6 @@ applications, UI/UX design, and cybersecurity.
 - 🌱 Currently improving my software development skills
 - 🔭 Currently working on P32 — Project & Portfolio
 - 💼 Open to internship: June 2027 – March 2028
-- 📍 Chiang Mai, Thailand
 
 ---
 
