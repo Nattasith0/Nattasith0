@@ -1,46 +1,42 @@
 
-# Hi, I'm Nattasith Manochai 👋
+# สวัสดีครับ ผม ณัฐสิทธิ์ มะโนชัย 👋
 
-### Software Engineering Student | Developer
+### นักศึกษาวิศวกรรมซอฟต์แวร์ | นักพัฒนา
 
-> Build with logic. Design with empathy.
-> Develop with security in mind.
+## 👨‍💻 เกี่ยวกับผม
 
-## 👨‍💻 About Me
+ผมเป็นนักศึกษาชั้นปีที่ 3 สาขาวิศวกรรมซอฟต์แวร์
+มหาวิทยาลัยเทคโนโลยีราชมงคลล้านนา (RMUTL)
+จังหวัดเชียงใหม่
 
-I'm a third-year Software Engineering student at
-Rajamangala University of Technology Lanna (RMUTL),
-Chiang Mai, Thailand.
+ผมสนใจด้านการทดสอบซอฟต์แวร์ การพัฒนาเว็บแบบ
+Full-stack แอปมือถือ การออกแบบ UI/UX
+และความปลอดภัยไซเบอร์
 
-I'm interested in full-stack development, mobile
-applications, UI/UX design, and cybersecurity.
-
-- 🎓 Major: Software Engineering
-- 📚 Expected Graduation: 2028
-- 🌱 Currently improving my software development skills
-- 🔭 Currently working on P32 — Project & Portfolio
-- 💼 Open to internship: June 2027 – March 2028
+- 🎓 สาขา: วิศวกรรมซอฟต์แวร์
+- 📚 คาดว่าจะสำเร็จการศึกษา: พ.ศ. 2571
+- 🔭 กำลังพัฒนา: P32 — ระบบบริหารโครงงานและแฟ้มผลงาน
+- 💼 พร้อมฝึกงาน: มิ.ย. 2570 – มี.ค. 2571
 
 ---
 
-## 💻 Technologies & Tools
+## 💻 เทคโนโลยีและเครื่องมือ
 
-### Programming Foundations
+### ภาษาโปรแกรมพื้นฐาน
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-### Web Development
+### การพัฒนาเว็บ
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-### Mobile & Augmented Reality
+### แอปมือถือและ Augmented Reality
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
@@ -48,12 +44,12 @@ applications, UI/UX design, and cybersecurity.
 ![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
 
-### Database & Services
+### ฐานข้อมูลและบริการ
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-### Development & Design Tools
+### เครื่องมือพัฒนาและออกแบบ
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
@@ -62,103 +58,97 @@ applications, UI/UX design, and cybersecurity.
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
 
-These technologies represent my academic learning
-and hands-on project experience.
+เทคโนโลยีเหล่านี้มาจากการเรียนและการทำโครงงานจริง
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 ผลงานเด่น
 
-### 01. P32 — Student Project Management & Digital Portfolio
+### 01. P32 — ระบบบริหารโครงงานนักศึกษาและแฟ้มผลงานดิจิทัล
 
-**Status:** In Development | Team Project
+**สถานะ:** กำลังพัฒนา | ทำเป็นทีม
 
-A full-stack platform for managing and tracking
-student projects and digital portfolios.
+แพลตฟอร์มสำหรับบริหารและติดตามโครงงานนักศึกษา
+พร้อมแฟ้มผลงานดิจิทัล
 
-**My responsibilities:**
-- System architecture and database design
-- Frontend and backend API development
-- Authentication and role-based access control
-- Software testing and debugging
+**หน้าที่ของผม:**
+- ออกแบบสถาปัตยกรรมระบบและฐานข้อมูล
+- พัฒนาหน้าจอและ Backend API
+- ทำระบบยืนยันตัวตนและกำหนดสิทธิ์ตามบทบาท
+- เขียน Unit test กับ Integration test และแก้ข้อบกพร่อง
+  (ผ่านการทดสอบ backend 551 รายการ และ frontend 208 รายการ)
 
-**Tech Stack:** Next.js, React, TypeScript,
+**เทคโนโลยี:** Next.js, React, TypeScript,
 Node.js, Express, PostgreSQL
 
-[View Repository](https://github.com/Nattasith0/p32-project-portfolio)
+[ดู Repository](https://github.com/Nattasith0/p32-project-portfolio)
 
-### 02. SE-NAV — Android Navigation Application
+### 02. SE-NAV — แอปนำทางบน Android
 
-**Solo Academic Project**
+**โครงงานการศึกษา | ทีม 2 คน**
 
-An Android navigation prototype supporting
-walking and driving modes.
+แอปนำทางต้นแบบบน Android
+รองรับโหมดเดินและขับรถ
 
-**Key features:**
-- Destination search and route preview
-- Live navigation and automatic rerouting
-- Camera-based 2D directional guidance
-- Thai voice navigation
-- Firebase App Check and backend API proxy
+**ฟีเจอร์หลัก:**
+- ค้นหาจุดหมายและดูเส้นทางก่อนเดินทาง
+- นำทางแบบเรียลไทม์และคำนวณเส้นทางใหม่อัตโนมัติ
+- ลูกศรบอกทาง 2 มิติบนภาพกล้อง
+- เสียงนำทางภาษาไทย
+- Firebase App Check และ Backend API proxy
 
-**My responsibilities:** Requirements, UI/UX design,
-system development, and testing.
+**หน้าที่ของผม:** ออกแบบโหมดนำทางเดินและขับรถ
+การคำนวณเส้นทางใหม่ ลูกศรบนภาพกล้อง
+เสียงนำทางภาษาไทย และ Backend API ที่มีการป้องกัน
+รวมถึงทดสอบแอปและแก้ส่วนที่ทดสอบไม่ผ่าน
 
-**Tech Stack:** Flutter, Dart, Python, Flask,
+**เทคโนโลยี:** Flutter, Dart, Python, Flask,
 Google Maps, Firebase
 
-[View Repository](https://github.com/Nattasith0/SE-NAV)
+[ดู Repository](https://github.com/Nattasith0/SE-NAV)
 
-### 03. MechaAR — Augmented Reality Learning Application
+### 03. MechaAR — แอปเรียนรู้ด้วย Augmented Reality
 
-**Solo Academic Project**
+**โครงงานการศึกษา | ทีม 2 คน**
 
-An educational Android application for exploring
-engineering equipment through interactive 3D
-models and augmented reality.
+แอป Android เพื่อการเรียนรู้อุปกรณ์วิศวกรรม
+ผ่านโมเดล 3 มิติและ Augmented Reality
 
-**Key features:**
-- Library of eight engineering devices
-- Search and category filtering
-- Interactive 3D model viewer
-- Image-based AR tracking
-- Interactive model controls
+**ฟีเจอร์หลัก:**
+- คลังอุปกรณ์วิศวกรรม 8 ชนิด
+- ค้นหาและกรองตามหมวดหมู่
+- ดูโมเดล 3 มิติแบบโต้ตอบได้
+- AR แบบอ้างอิงภาพ
+- ควบคุมโมเดลได้
 
-**My responsibilities:** Requirements, UI/UX design,
-application development, and testing.
+**หน้าที่ของผม:** ออกแบบหน้าจอหลักและ user flow
+และพัฒนาบางส่วนใน Unity
 
-**Tech Stack:** Unity, C#, AR Foundation, ARCore
+**เทคโนโลยี:** Unity, C#, AR Foundation, ARCore
 
-[View Repository](https://github.com/Nattasith0/MechaAR)
+[ดู Repository](https://github.com/Nattasith0/MechaAR)
 
 ---
 
-## 🏆 Certifications
+## 🏆 ใบรับรอง
 
 - **IC3 Digital Literacy Certification**
   Global Standard 6 — Level 1
-  Issued: January 23, 2026
+  ได้รับเมื่อ 23 มกราคม 2569
 
 - **Fortinet NSE 2**
   Network Security Expert Level 2
+  ได้รับเมื่อ 14 สิงหาคม 2569
 
 ---
 
-## 🎯 Areas of Interest
-
-- Software Engineering
-- Full-Stack Development
-- Mobile Application Development
-- UI/UX Design
-- Cybersecurity
-- Software Testing
-
----
-
-## 📫 Connect with Me
+## 📫 ช่องทางติดต่อ
 
 [![GitHub](https://img.shields.io/badge/GitHub-Nattasith0-181717?style=for-the-badge&logo=github)](https://github.com/Nattasith0)
 
+- [เว็บ Portfolio](https://nattasith0.github.io/Nattasith_Site/)
+- [LinkedIn](https://www.linkedin.com/in/nathasit-manochai)
+
 ---
 
-*Always learning, building, and improving.*
+*เรียนรู้ สร้าง และพัฒนาต่อไปเรื่อย ๆ*
