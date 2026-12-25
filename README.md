@@ -22,10 +22,11 @@ Full-stack แอปมือถือ การออกแบบ UI/UX
 
 ## 💻 เทคโนโลยีและเครื่องมือ
 
-### ภาษาโปรแกรมพื้นฐาน
+### ภาษาพื้นฐาน
 
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### การพัฒนาเว็บ
@@ -39,7 +40,6 @@ Full-stack แอปมือถือ การออกแบบ UI/UX
 ### แอปมือถือและ Augmented Reality
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)
 ![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
@@ -53,10 +53,11 @@ Full-stack แอปมือถือ การออกแบบ UI/UX
 
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Postman (พื้นฐาน)](https://img.shields.io/badge/Postman_%28%E0%B8%9E%E0%B8%B7%E0%B9%89%E0%B8%99%E0%B8%90%E0%B8%B2%E0%B8%99%29-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-222222?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
 เทคโนโลยีเหล่านี้มาจากการเรียนและการทำโครงงานจริง
 
@@ -75,7 +76,8 @@ Full-stack แอปมือถือ การออกแบบ UI/UX
 - ออกแบบสถาปัตยกรรมระบบและฐานข้อมูล
 - พัฒนาหน้าจอและ Backend API
 - ทำระบบยืนยันตัวตนและกำหนดสิทธิ์ตามบทบาท
-- เขียน Unit test กับ Integration test และแก้ข้อบกพร่อง
+- ใช้ AI ช่วยเขียน Unit test กับ Integration test
+  แล้วรันและตรวจผลเอง รวมถึงแก้ข้อบกพร่อง
   (ผ่านการทดสอบ backend 551 รายการ และ frontend 208 รายการ)
 
 **เทคโนโลยี:** Next.js, React, TypeScript,
@@ -97,12 +99,12 @@ Node.js, Express, PostgreSQL
 - เสียงนำทางภาษาไทย
 - Firebase App Check และ Backend API proxy
 
-**หน้าที่ของผม:** ออกแบบโหมดนำทางเดินและขับรถ
-การคำนวณเส้นทางใหม่ ลูกศรบนภาพกล้อง
-เสียงนำทางภาษาไทย และ Backend API ที่มีการป้องกัน
+**หน้าที่ของผม:** ออกแบบการคำนวณเส้นทางใหม่
+เสียงนำทางภาษาไทย และ Backend API
 รวมถึงทดสอบแอปและแก้ส่วนที่ทดสอบไม่ผ่าน
+ส่วนเพื่อนออกแบบหน้าจอ user flow และลูกศรบนภาพกล้อง
 
-**เทคโนโลยี:** Flutter, Dart, Python, Flask,
+**เทคโนโลยี:** Flutter, Dart, Python,
 Google Maps, Firebase
 
 [ดู Repository](https://github.com/Nattasith0/SE-NAV)
@@ -121,8 +123,8 @@ Google Maps, Firebase
 - AR แบบอ้างอิงภาพ
 - ควบคุมโมเดลได้
 
-**หน้าที่ของผม:** ออกแบบหน้าจอหลักและ user flow
-และพัฒนาบางส่วนใน Unity
+**หน้าที่ของผม:** พัฒนาบางส่วนใน Unity โดยใช้ AI ช่วย
+และออกแบบหน้าจอหลักและ user flow ร่วมกับเพื่อน
 
 **เทคโนโลยี:** Unity, C#, AR Foundation, ARCore
 
