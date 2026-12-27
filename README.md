@@ -78,6 +78,7 @@ Full-stack แอปมือถือ การออกแบบ UI/UX
 - ใช้ AI ช่วยเขียน Unit test กับ Integration test
   แล้วรันและตรวจผลเอง รวมถึงแก้ข้อบกพร่อง
   (ผ่านการทดสอบ backend 551 รายการ และ frontend 208 รายการ)
+- ทดสอบ API ด้วย Postman (พื้นฐาน)
 
 **เทคโนโลยี:** Next.js, React, TypeScript,
 Node.js, Express, PostgreSQL
